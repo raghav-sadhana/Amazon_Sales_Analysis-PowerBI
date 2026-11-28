@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyses Amazon product listings from 2019 to 2022. It tracks sales and customer-interest KPIs (YTD, QTD), compares product categories, and surfaces the top products by sales and reviews.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Project Overview
 
