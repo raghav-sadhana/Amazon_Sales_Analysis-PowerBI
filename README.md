@@ -98,5 +98,5 @@ Power BI, DAX (time intelligence: `TOTALYTD`, `TOTALQTD`), data modelling (date 
 ## Author
 
 **Raghav Sadhana**
-- LinkedIn: https://www.linkedin.com/in/raghav-sadhana-710a1a318
-- GitHub: https://github.com/raghav-sadhana
+- [LinkedIn](https://www.linkedin.com/in/raghav-sadhana-710a1a318)
+- [GitHub](https://github.com/raghav-sadhana)
